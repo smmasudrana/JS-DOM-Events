@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Event</title>
+    <style>
+        body{
+            border: 2px solid red;
+            margin: 2px;
+        }
+        section{
+            border: 2px solid green;
+            margin: 2px;
+        }
+        ol{
+            border: 2px solid purple;
+            margin: 2px;
+        }
+        li{
+            border: 2px solid blue;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Explore event bubble</h1>
+    <section id="list-container">
+        <h3>List of things</h3>
+        <ol id="item-list">
+            <li id="item-1">aalu</li>
+            <li id="item-2">begun</li>
+            <li id="item-3">potol</li>
+            <li id="item-4">mach</li>
+            <li id="item-5">magsho</li>
+            <li id="item-5">dim</li>
+        </ol>
+    </section>
+
+
+
+    <script>
+        //list item 2 click handler.
+        document.getElementById('item-2')
+        .addEventListener('click', function(event){
+            console.log('tik tak taik atk')
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+        })
+
+        //ol click handler.
+        document.getElementById('item-list')
+        .addEventListener('click', function(){
+            console.log('ol clickd')
+        })
+
+        //list container click handler.
+        document.getElementById('list-container')
+        .addEventListener('click', function(){
+            console.log('list container clicked')
+        })
+    </script>
+</body>
+</html>
