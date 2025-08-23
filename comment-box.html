@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comment Box</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <h1>My Awesome comment box. write what in your mind!</h1>
+    <section>
+        <h1>All comments here</h1>
+        <div id="comment-container">
+            <p class="comment">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Odit, eum? Ullam, architecto! Obcaecati quasi molestias perferendis eaque id explicabo, quo dignissimos facere placeat suscipit consequatur. Fugit dignissimos alias possimus expedita.</p>
+            
+        </div>
+        <textarea id="comment-box" id="" cols="60" rows="5"></textarea> <br>
+        <button id="comment-btn">Comment</button>
+    </section>
+
+    <script>
+        //setp 1 : set an event handler to the button.
+        document.getElementById('comment-btn')
+        .addEventListener('click', function(){
+
+            //step 2: get the text weitten in the comment text area.
+            const commentBox = document.getElementById('comment-box');
+            const newComment = commentBox.value;
+
+            //step 3: get the parent node where to puclish comment.
+            const commentContainer = document.getElementById('comment-container');
+
+            //step 4: create a comment p and set the innerText.
+            const commentElement = document.createElement('p');
+            commentElement.classList.add('comment');
+            commentElement.innerText = newComment;
+
+            //step 5: append the new p tag to the parent node.
+            commentContainer.appendChild(commentElement);
+
+            //step 6: clean the text area.
+            commentBox.value ='';
+
+
+        })
+
+
+    </script>
+    <script src="js/comment.js"></script>
+</body>
+</html>

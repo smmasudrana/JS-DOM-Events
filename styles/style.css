@@ -1,0 +1,10 @@
+body{
+    padding: 10px 50px;
+}
+.comment{
+    padding: 20px;
+    color: black;
+    background-color:rgb(170, 240, 240);
+    border: 2px solid forestgreen;
+    border-radius: 5px;
+}
