@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More Events</title>
+</head>
+<body>
+    <button id="btn-mouse">Micky mouse minnine</button>
+    <input id="user-name" placeholder="Enter your name" type="text">
+
+
+    <script>
+        //mouse enter
+        document.getElementById('btn-mouse')
+        .addEventListener('mouseenter', function(){
+            console.log('tiggered')
+        })
+
+        //mouse move
+        document.getElementById('btn-mouse')
+        .addEventListener('mousemove', function(){
+            console.log('tiggered')
+        })
+
+        //mouse out
+        document.getElementById('btn-mouse')
+        .addEventListener('mouseout', function(){
+            console.log('tiggered')
+        })
+
+        //input focus
+        document.getElementById('user-name')
+        .addEventListener('focus', function(){
+            console.log('user about write name');
+        })
+        //input blur
+        document.getElementById('user-name')
+        .addEventListener('blur', function(){
+            console.log('user done with name');
+        })
+
+        //input keydown
+        document.getElementById('user-name')
+        .addEventListener('keydown', function(event){
+            console.log('typing', event.target.value);
+        }) 
+
+        //input keyup
+        document.getElementById('user-name')
+        .addEventListener('keyup', function(event){
+            console.log('typing', event.target.value);
+        })
+
+
+    </script>
+    
+</body>
+</html>
